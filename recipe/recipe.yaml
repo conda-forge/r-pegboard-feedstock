@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.9"
+  version: "0.8.0"
 
 package:
   name: r-pegboard
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/carpentries/pegboard/archive/refs/tags/${{ version }}.tar.gz
-  sha256: ee9c429e792817ea269b43c98bc95bcab62aaff41d30754377cd4d7e73539611
+  sha256: 934d5b65bde077f4eaaf1c885e7299d409aab9e04c4cdbed7b79257dbcec9b31
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   script: ${{ R }} CMD INSTALL --build .
 
